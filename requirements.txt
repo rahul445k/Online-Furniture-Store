@@ -1,0 +1,12 @@
+# Furniture Bazar — Python Dependencies
+# Install with:  uv pip install -r requirements.txt
+
+flask>=2.3.0          # REST API backend (replaces FastAPI for offline compatibility)
+flask-cors>=4.0.0     # CORS support for web dashboard
+requests>=2.28.0      # HTTP client used by the Tkinter GUI to call the backend
+
+# Tkinter is built into Python — no pip install needed.
+# SQLite3 is built into Python — no pip install needed.
+
+# Optional (production deployment):
+# gunicorn>=21.0       # Production WSGI server for Flask
